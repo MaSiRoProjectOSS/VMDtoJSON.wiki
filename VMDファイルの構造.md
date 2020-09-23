@@ -157,7 +157,7 @@
 | No. | データ名      |   サイズ    |        型        | 備考 |
 |-----|:--------------|:-----------:|:----------------:|:-----|
 | 1   | Count         |      4      |       int        |      |
-| 2   | IKVisibleData | 61  * Count | ST_IKVisibleData |      |
+| 2   | IKVisibleData | 16 * Count<br>+ 21 * ST_IKVisibleData.Count | ST_IKVisibleData |      |
 
 * ST_IKVisibleData
 
@@ -166,7 +166,7 @@
 | 1   | FlameNo  | 4           | uint      |      |
 | 1   | Visible  | 4           | int       |      |
 | 1   | Count    | 4           | int       |      |
-| 2   | IKData   | 61  * Count | ST_IKData |      |
+| 2   | IKData   | 21  * Count | ST_IKData |      |
 
 
 
