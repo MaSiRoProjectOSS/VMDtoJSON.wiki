@@ -157,7 +157,7 @@
 | No. | データ名      |   サイズ    |        型        | 備考 |
 |-----|:--------------|:-----------:|:----------------:|:-----|
 | 1   | Count         |      4      |       int        |      |
-| 2   | IKVisibleData | 16 * Count<br>+ 21 * ST_IKVisibleData.Count | ST_IKVisibleData |      |
+| 2   | IKVisibleData | 12 * Count<br>+ 21 * ST_IKVisibleData.Count | ST_IKVisibleData |      |
 
 * ST_IKVisibleData
 
